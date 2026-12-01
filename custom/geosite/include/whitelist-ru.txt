@@ -30,3 +30,5 @@ starline.ru
 tbank.ru
 ticketland.ru
 travel2moscow.com
+# avito.com (avitostat и др., IP AS201012) — проверено в БС МТС 01.12: 10/10
+avito.com
